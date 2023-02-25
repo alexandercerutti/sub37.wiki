@@ -35,3 +35,11 @@ So here we get to the current architecture:
 - Some adapters (like `@sub37/webvtt-adapter`), will know how to parse the content and return the structure in the format known by the server.
 
 Such architecture obliviously offers the possibility to replace both the adapters and the renderer, even if the renderer is there to stay (in fact, creating a new renderer might not be worth the time).
+
+## Soundness first
+
+One of the main goals for this library was to achieve human-friendly error handling. When a library is modular and swappable with modules out of your control (someone might be interested in creating its own adapter for its own proprietary subtitles data format), you cannot let things get easily out of control.
+
+There could be several points of failure in a library like this. That's why it is important to estimate which could be the possible failures, how to catch them, and how to make them human-friendly.
+
+All the errors in this library extend the native `Error` class and have some extensive error messages that explain what is happening, either the issue is nested or not.
