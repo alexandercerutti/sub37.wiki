@@ -1,9 +1,9 @@
 Let's talk about `sub37` architecture. Here we'll provide an overview, as it will get more and more detailed as you keep reading across the pages.
 
-When building a subtitle system, there are basically 2 components to take into consideration. Two components that answer to the following questions:
+When building a subtitle system, there are initially 2 components to take into consideration. Two components that answer the following questions:
 
  - What will handle the timed painting of the subtitles on the screen?
- - What will handle the timed serving of the subtitles so that the can be rendered?
+ - What will handle the timed serving of the subtitles so that they can be rendered?
 
 There are some common terms used to describe them: respectively a `renderer` and a `server`. Of course, "server" must not be intended as the "server" of the Client-Server Architecture: we are at a higher knowledge level here and we are working on the client side.
 
@@ -28,6 +28,10 @@ Architecturally speaking, for you that do not know, the adapter is a way to tran
 
 </div>
 
+So here we get to the current architecture:
 
+- A renderer (`@sub37/captions-renderer`) that will handle whatever is about creating elements and showing subtitles to users;
+- The server (`@sub37/server`) that will serve in a timed manner the subtitles to be shown;
+- Some adapters (like `@sub37/webvtt-adapter`), will know how to parse the content and return the structure in the format known by the server.
 
-<more to come ...>
+Such architecture obliviously offers the possibility to replace both the adapters and the renderer, even if the renderer is there to stay (in fact, creating a new renderer might not be worth the time).
