@@ -25,3 +25,22 @@ We might draw them down. What comes out? A timeline like those on video editing 
 <img alt="timeline" src="https://user-images.githubusercontent.com/5442545/221419743-e777b01c-98ab-482a-a980-2f23824c1d0e.svg" width="900">
 </div>
 
+So, the principle is that when we are at a certain point, we must show **all the cues belonging to that moment**. Hence, we need to check for a suitable data structure that will be able to contain cues in the correct way and allow us to retrieve only those we are looking for, at a specific time.
+
+## Interval Binary Tree
+
+After some researches, the most suitable structure to be adopted felt to be the Interval Binary Tree because, unlike normal binary trees, each node (or _leaf_) owns its own starting point and its own ending point. Also, each node has a maximum value consisting of the maximum value of its subtree, so it can easily tell if its subtree should be queried or not to look for possible cues. 
+
+In our case, the maximum value is the ending time of the cue. In the IBT, we are going to add a left leaf if the new node `low` (in our case the `startTime`) is lower than the node's `low`. We are going to add it a right leaf otherwise.
+
+<div align="center">
+<img alt="timeline-ibt" src="https://user-images.githubusercontent.com/5442545/221443049-de7bd8c0-7b67-4f65-9da7-d7360e8d3f35.svg" width="900">
+</div>
+
+Each node owns a "max value" which, for the current implementation, represents the max between its own `high` and the next node that is going to be inserted. Hence, if a new longer node is being inserted, all the parent nodes will update with a new maximum.
+
+This structure allows us to protect ourselves from unordered cues, just like the example above, where the yellow cue is the first getting inserted (and, therefore, the uppermost root).
+
+It comes by itself that if all the cues are ordered and perfectly sequential, a right-only IBT will be created.
+
+Querying the IBT in the example for the range `[ 15.300, 18.100 ]` (300ms and 100ms), the interrogation will proceed only right and retrieve the root and the first children on right.
