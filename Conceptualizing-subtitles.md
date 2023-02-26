@@ -13,4 +13,4 @@ In reality, technically speaking, both will be rendered in the same way: the onl
 
 Once data becomes identified and not just random binary data, this data can be seen as a "track", a sequence of data with a specific meaning that is subsequently ordered.
 
-<more to come>
+< more to come... >
