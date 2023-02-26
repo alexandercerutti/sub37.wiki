@@ -22,6 +22,5 @@ It comes naturally to think, then, that some cues might therefore overlap and be
 We might draw them onto a timeline. What comes out? A timeline like those on video editing software.
 
 <div align="center">
-<img alt="timeline" src="https://user-images.githubusercontent.com/5442545/221412786-d9aafcff-6747-4a9c-a095-d2678320cad0.png" width="1000">
+<img alt="timeline" src="https://user-images.githubusercontent.com/5442545/221413671-8df6099e-37ff-498a-b43c-8722add0f3f6.svg" width="1000">
 </div>
-
