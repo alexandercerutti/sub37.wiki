@@ -34,7 +34,7 @@ After some researches, the most suitable structure to be adopted felt to be the 
 In our case, the maximum value is the ending time of the cue. In the IBT, we are going to add a left leaf if the new node `low` (in our case the `startTime`) is lower than the node's `low`. We are going to add it a right leaf otherwise.
 
 <div align="center">
-<img alt="timeline-ibt" src="https://user-images.githubusercontent.com/5442545/221443049-de7bd8c0-7b67-4f65-9da7-d7360e8d3f35.svg" width="900">
+<img alt="timeline-ibt" src="https://user-images.githubusercontent.com/5442545/221672769-dc6d2f11-0b86-4a04-89ca-235c039ffe4a.svg" width="900">
 </div>
 
 Each node owns a "max value" which, for the current implementation, represents the max between its own `high` and the next node that is going to be inserted. Hence, if a new longer node is being inserted, all the parent nodes will update with a new maximum.
