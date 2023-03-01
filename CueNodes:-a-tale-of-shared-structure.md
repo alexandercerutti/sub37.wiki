@@ -31,9 +31,7 @@ For those familiar with the format, `Entities` interface has been created by tak
 Styles get usually associated with the tags or might create new tags.
 
 <div align="center">
-
-<img alt="entities" src="https://user-images.githubusercontent.com/5442545/222256537-bbeb5f89-9a57-44ad-ba66-78946849ebc2.svg" width="1000px">
-
+<img alt="entities" src="https://user-images.githubusercontent.com/5442545/222257220-582579e8-e375-4f07-ba13-49389065ce9c.svg" width="1000px">
 </div>
 
 ## Bring Your Own X
