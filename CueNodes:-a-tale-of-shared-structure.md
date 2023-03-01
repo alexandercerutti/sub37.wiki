@@ -30,6 +30,12 @@ For those familiar with the format, `Entities` interface has been created by tak
 
 Styles get usually associated with the tags or might create new tags.
 
+<div align="center">
+
+<img alt="entities" src="https://user-images.githubusercontent.com/5442545/222256537-bbeb5f89-9a57-44ad-ba66-78946849ebc2.svg" width="1000px">
+
+</div>
+
 ## Bring Your Own X
 
 To allow for being dynamic enough, `CueNode` introduces the support to some properties such as every adapter can set their own. Such systems are commonly called `Bring You Own X`.
