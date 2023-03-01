@@ -80,9 +80,9 @@ export interface Region {
 
 `RenderingModifiers` are a set of properties that will change how a cue will get rendered. It might be its text alignment, its width, and its position in its _cuebox_ (which, in `@sub37/captions-renderer` is equivalent to the region box).
 
-For example, in case of WebVTT, a `position:60%,line-right` property might be available. This means that the cue should be aligned on 60% on its right side. This means that its `width` will be 60%. In the case of `position:30%,line-left`, the cue should be placed at 30% on its left side. Which means that there will be a left offset of the _cuebox_ of 30% and then the cue, whatever will it be its `width`.
+For example, in the case of WebVTT, a `position:60%,line-right` property might be available. This means that the cue should be aligned on 60% on its right side. This means that its _cuebox_'s `width` will be 60%. In the case of `position:30%,line-left`, the cue should be placed at 30% on its left side. This means that there will be a left offset of the _cuebox_ of 30% and then the cue, whatever will it be its `width`.
 
-So, `RenderingModifiers` allow, by being compliant with this interface, to change how the cue will actually show up.
+So, `RenderingModifiers` allow, by being compliant with this interface, to change how the cue and its box will actually show up.
 
 It is described below. `id` should be a predictable and generated id that adapters should implement, such as two cues with the same final most important properties will have the same `id`. This will allow `@sub37/captions-renderer` to create a different region for a set of cues with different rendering modifiers.
 
