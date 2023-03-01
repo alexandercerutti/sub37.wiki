@@ -2,9 +2,11 @@ Of course, a subtitle system could not be considered one without a structure to 
 
 The issue is exactly that: supporting several formats of subtitles requires a solid central point to rely on to perform several operations. So, here are the `CueNode`s.
 
-`CueNode` is a data structure, and a class, thought to support the most common features of the subtitles world, starting with WebVTT but without leaving on the side other formats. So, the aim was to create a complete but flexible structure to which adapters could convert to.
+`CueNode` is a data structure, and a class, thought to support the most common features of the subtitles world, starting with WebVTT but without leaving on the side other formats. So, the aim was to create a complete but flexible structure to which adapters could convert.
 
-It is composed of the following properties, plus some methods / getters / setters that are not that important at the moment:
+`CueNode`s will get inserted inside an IBT (Interval Binary Tree, as we discussed in the previous page), one tree per track.
+
+It is composed of the following properties, plus some methods/getters/setters that are not that important at the moment:
 
 ```typescript
 class CueNode {
