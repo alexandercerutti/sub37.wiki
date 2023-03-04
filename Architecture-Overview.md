@@ -36,6 +36,11 @@ So here we get to the current architecture:
 
 Such architecture obliviously offers the possibility to replace both the adapters and the renderer, even if the renderer is there to stay (in fact, creating a new renderer might not be worth the time).
 
+So, here below a diagram of how the whole system works:
+
+![architecture-schema](https://user-images.githubusercontent.com/5442545/222930860-0e35347f-37c5-42a1-81a9-eefe54c16b8f.svg)
+
+
 ## Soundness first
 
 One of the main goals for this library was to achieve human-friendly error handling. When a library is modular and swappable with modules out of your control (someone might be interested in creating its own adapter for its own proprietary subtitles data format), you cannot let things get easily out of control.
