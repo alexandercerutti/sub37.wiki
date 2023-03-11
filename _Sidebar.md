@@ -7,3 +7,4 @@
 ## Creating Adapters
 
 - [Knowing your format](https://github.com/alexandercerutti/sub37/wiki/Adapters:-knowing-your-format)
+- [Guidelines and rules](https://github.com/alexandercerutti/sub37/wiki/Adapters-guidelines-and-rules)
