@@ -1,9 +1,9 @@
-### Concepts
+## Concepts
 
 - [Architecture Overview](https://github.com/alexandercerutti/sub37/wiki/Architecture-Overview)
 - [Conceptualizing Subtitles](https://github.com/alexandercerutti/sub37/wiki/Conceptualizing-subtitles)
 - [CueNodes: a tale of a shared structure](https://github.com/alexandercerutti/sub37/wiki/CueNodes:-a-tale-of-a-shared-structure)
 
-### Creating Adapters
+## Creating Adapters
 
 [Knowing your format](https://github.com/alexandercerutti/sub37/wiki/Adapters:-knowing-your-format)
