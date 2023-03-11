@@ -75,7 +75,7 @@ A `ParseResult` is a container that will expose two properties: `data`, which is
 `ParseError` is an object with the following structure:
 
 ```typescript
-{
+interface ParseError {
 	error: Error;
 	isCritical: boolean;
 	failedChunk: unknown;
