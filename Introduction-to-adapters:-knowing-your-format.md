@@ -1,0 +1,11 @@
+As we were saying previously, the architecture expects some adapters to be sent to `@sub37/server`. By doing this way, we can narrow most of the features of a subtitles format to the adapter scope itself. In fact, if some features requires getting out of the adapter scope, some changes in the server and in renderer will be for sure required.
+
+> A specific example case of what reported above are the "[metadata cues](https://www.w3.org/TR/webvtt1/#metadata-text)", a WebVTT feature that (at the moment of writing) is not supported. This feature would require some extension of CueNode or, generally speaking, of the server.
+
+### One adapter for one format
+
+An adapter is a single unit and, for this reason, it should be used to support only one format. This is not a strict rule, but as you will see below, each adapter owns a mime-type. You could technically support several formats under the same mime-type...
+
+<div align="center">
+   <img alt="but why?" src="https://user-images.githubusercontent.com/5442545/224495079-90529f5d-b569-4872-a78d-63106c0efd4d.gif">
+</div>
