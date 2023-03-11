@@ -6,5 +6,5 @@
 
 ## Creating Adapters
 
-- [Knowing your format](https://github.com/alexandercerutti/sub37/wiki/Adapters:-knowing-your-format)
+- [Knowing your format](https://github.com/alexandercerutti/sub37/wiki/Introduction-to-adapters:-knowing-your-format)
 - [Guidelines and rules](https://github.com/alexandercerutti/sub37/wiki/Adapters-guidelines-and-rules)
