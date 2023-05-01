@@ -30,6 +30,9 @@ export class MyAdapter extends BaseAdapter {
 
 2) `toString` method. This override will let some errors have a meaningful error message, containing your adapter's name. An adapter will be completely rejected if `toString` is not overridden.
 
+> **Warning**
+> Starting from v1.1, this won't be needed anymore. ⚠
+
 **Both static and instance `toString` methods are required to get overridden.**
 
 ```typescript
