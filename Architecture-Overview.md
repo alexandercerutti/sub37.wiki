@@ -18,7 +18,7 @@ So, as long as the format to understand is only one, we could put the logic that
 
 Here comes the architectural solution: an adapter and a common format.
 
-Architecturally speaking, for you that do not know, the adapter is a way to transform some data into a known format to allow components to be independent. The known format is defined as where the main logic is built (in our case the "server"). It is not said that in the architecture there will be only one adapter: many can exist and data can be transformed several times before achieving the last one.
+Architecturally speaking, for those of you that do not know, an adapter is a way to transform some data into a known format to allow components to be independent. The known format is defined as where the main logic is built (in our case the "server"). It is not said that in the architecture there will be only one adapter: many can exist and data can be transformed several times before achieving the last one.
 
 <div align="center">
 
