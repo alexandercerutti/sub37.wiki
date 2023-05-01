@@ -4,6 +4,12 @@ As per the current web standards, the current situation in web media handling co
 
 Each adapter must be a class, which will get instanced by `@sub37/server` when used. Each session creates a new adapter instance. By doing this way, different adapters could hold session information without polluting the module scope. Yet, this is still possible, but it will be your choice to decide whether risk suffering by doing this.
 
+### Each adapter should own a meaningful name
+
+Adapters should own a meaningful class name, that will describe exactly which format the adapter will support. The adapter also shouldn't be an _anonymous class_**.
+
+This is not strict and necessary but very suggested. Starting from v1.1, `BaseAdapter` overrides the `toString()` method to print the class name when invoked. This happens when emitting errors or printing logs. Therefore, having a meaningful name will allow you to have better logs.
+
 ### Each adapter should extend a base adapter
 
 As per the title, `@sub37/server` exposes a class, `BaseAdapter` which **must** be used by every adapter. This base class will create the required methods so that, if they do not get overridden, they will end up throwing a meaningful error for adapters developers and users.
