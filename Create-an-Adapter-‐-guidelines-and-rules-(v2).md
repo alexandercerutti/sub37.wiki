@@ -112,6 +112,31 @@ Yielded errors can either be critical or non-critical:
 - Critical will halt immediately the parsing.
 - Non-critical will be emitted as `CUE_ERROR` event in the server.
 
+#### All the errors should extend native class `Error`
+
+> [!NOTE]
+> This is a guideline, not a rule. However, it is highly suggested to follow it.
+
+The core idea is very easy: extending native functionalities, makes everything working better.
+In fact, `Error` natively has a `name` property and a `message` property.
+
+Both can be overridden when you define your error. Overriding the `name` allows it to be printed when `toString()` is invoked on it.
+Also, this avoid loss of information after minification.
+
+This is how your error class implementation should look like:
+
+```typescript
+export class MissingContentError extends Error {
+	constructor() {
+		super();
+		this.name = "MissingContentError";
+		this.message = "Cannot parse content. Empty content received.";
+	}
+}
+```
+
+
+
 
 #### Representing the region of a cue
 
