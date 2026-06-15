@@ -132,3 +132,5 @@ It is important that the `id` is consistent across same-region elements, as rend
 
 > [!NOTE]
 > Although the adapters were born to run in the browser and not in the backend, future revisions might unlock further usages in the backend. Therefore, it is advised to not use any environment-specific API. Those should be relegated to be used in the renderer, which knows the platform.
+
+As a general suggestion, you are invited to study how other adapters are made to understand better how they were designed and how yours can be designed.
