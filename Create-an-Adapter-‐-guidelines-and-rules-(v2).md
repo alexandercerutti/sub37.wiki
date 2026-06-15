@@ -119,7 +119,7 @@ If your captions format supports regions, you should define them through the `Re
 
 ```ts
 import type { Region } from "@sub37/adapter-utils/Region";
-/Users/alexander/Developer/sub37/packages/adapter-utils/src/MissingContentError.ts
+
 export class MyRegionImplementation implements Region {
     ...
 }
