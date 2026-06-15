@@ -25,6 +25,8 @@ export class MyAdapter extends BaseAdapter {
 }
 ```
 
+---
+
 #### `toString` method
 
 > [!NOTE]
@@ -53,6 +55,8 @@ export class MyAdapter extends BaseAdapter {
 	...
 }
 ```
+
+---
 
 #### `parse` instance method
 
@@ -112,7 +116,9 @@ Yielded errors can either be critical or non-critical:
 - Critical will halt immediately the parsing.
 - Non-critical will be emitted as `CUE_ERROR` event in the server.
 
-#### All the errors should extend native class `Error`
+---
+
+### All the errors should extend native class `Error`
 
 > [!NOTE]
 > This is a guideline, not a rule. However, it is highly suggested to follow it.
@@ -139,7 +145,7 @@ export class MissingContentError extends Error {
 > Another guideline is to add the redundancy of "Error" at the end of the name.
 
 
-#### Representing the region of a cue
+### Representing the region of a cue
 
 If your captions format supports regions, you should define them through the `Region` interface.
 
