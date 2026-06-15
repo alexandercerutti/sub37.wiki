@@ -4,15 +4,9 @@ As per the current web standards, the current situation in web media handling co
 
 Each adapter must be a class, which will get instanced by `@sub37/server` when used. Each session creates a new adapter instance. By doing this way, different adapters could hold session information without polluting the module scope. Yet, this is still possible, but it will be your choice to decide whether risk suffering by doing this.
 
-### Each adapter should own a meaningful name
-
-Adapters should own a meaningful class name, that will describe exactly which format the adapter will support. The adapter also shouldn't be an _anonymous class_**.
-
-This is not strict and necessary but very suggested. Starting from v1.1, `BaseAdapter` overrides the `toString()` method to print the class name when invoked. This happens when emitting errors or printing logs. Therefore, having a meaningful name will allow you to have better logs.
-
 ### Each adapter should extend a base adapter
 
-As per the title, `@sub37/server` exposes a class, `BaseAdapter` which **must** be used by every adapter. This base class will create the required methods so that, if they do not get overridden, they will end up throwing a meaningful error for adapters developers and users.
+`@sub37/adapter-utils` (starting from v2) exposes a class, `BaseAdapter` which **must** be used by every adapter. This base class will create the required methods so that, if they do not get overridden, they will end up throwing a meaningful error for adapters developers and users.
 
 ### Each adapter must override some base adapter methods and properties.
 
@@ -34,10 +28,10 @@ export class MyAdapter extends BaseAdapter {
 }
 ```
 
-2) `toString` method. This override will let some errors have a meaningful error message, containing your adapter's name. An adapter will be completely rejected if `toString` is not overridden.
+2) `toString` method. This override will let some errors have a meaningful error message, containing your adapter's name. ~An adapter will be completely rejected if `toString` is not overridden.~ `BaseAdapter` overrides the `toString()` method to print the class name when invoked. This happens when emitting errors or printing logs. Therefore, having a meaningful name will allow you to have better logs.
 
-> **Warning**
-> Starting from v1.1, this won't be needed anymore. ⚠
+> [!NOTE]
+> Before v1.1, this was required. This is not anymore the case.
 
 **Both static and instance `toString` methods are required to get overridden.**
 
@@ -59,7 +53,7 @@ export class MyAdapter extends BaseAdapter {
 }
 ```
 
-3) `parse` instance method. This is the core of your logic. `.parse()` is the entry point of your adapter, and will be invoked when some content is ready to be parsed. This method will receive the content passed to the tracks.
+3) `parse` instance method. This is the core of your logic and the entry point of your adapter. It will be invoked when some content is ready to be parsed. This method will receive the content passed to the tracks.
 
 As the content can be of several formats, for Typescript folks, the parameter is marked to be `unknown`, so that you can specify the type when overriding the `.parse()` method.
 
