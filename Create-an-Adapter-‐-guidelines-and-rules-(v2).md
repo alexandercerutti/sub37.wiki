@@ -71,7 +71,7 @@ This method is a generator, that must yield either when there's an error or when
 > }
 > ```
 
-Yielding allows the server to invoke the parser lazily and optimize the time spent on the main thread while the video streaming is loading.
+Yielding allows the server to invoke the parser lazily and optimize the time spent on the main thread while the video streaming is loading. `ParseGenerator` interface expects adapter to always yield and array of `CueNode[] | ParseError[]`.
 
 ```typescript
 import { CueNode } from "@sub37/adapter-utils/CueNode.js";
