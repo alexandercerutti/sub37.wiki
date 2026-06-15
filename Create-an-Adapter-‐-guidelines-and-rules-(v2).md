@@ -131,4 +131,4 @@ Each Region should have an ID and has a method `getOrigin`, that will allow you 
 It is important that the `id` is consistent across same-region elements, as rendering might be using it to reuse the region element instead of creating a new one.
 
 > [!NOTE]
-> Although the adapters were born to run in the browser and not in the backend, future revisions might unlock further usages in the backend. Therefore, it is advised to not use any browser-specific API. Those should be relegated to be used in the renderer, which knows the platform.
+> Although the adapters were born to run in the browser and not in the backend, future revisions might unlock further usages in the backend. Therefore, it is advised to not use any environment-specific API. Those should be relegated to be used in the renderer, which knows the platform.
