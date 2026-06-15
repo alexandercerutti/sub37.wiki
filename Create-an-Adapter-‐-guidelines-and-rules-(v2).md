@@ -135,7 +135,8 @@ export class MissingContentError extends Error {
 }
 ```
 
-
+> [!NOTE]
+> Another guideline is to add the redundancy of "Error" at the end of the name.
 
 
 #### Representing the region of a cue
