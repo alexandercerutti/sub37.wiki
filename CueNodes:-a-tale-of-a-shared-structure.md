@@ -36,7 +36,7 @@ Styles get usually associated with the tags or might create new tags.
 
 ## Bring Your Own X
 
-To allow for being dynamic enough, `CueNode` introduces the support to some properties such as every adapter can set their own by just being compliant with the contract. Such systems are commonly called `Bring You Own X`.
+Sub37 adopts the model of "_Bring your own X_" to allow adapters specify some details to be used on render-time. This allows `CueNode` renderign to be dynamic and customizable enough, according to the rules of adapters.
 
 It is the case of `Region` and `RenderingModifiers`.
 
@@ -44,7 +44,7 @@ It is the case of `Region` and `RenderingModifiers`.
 
 Most of the subtitle standards and format run on the concept of Regions. They are the boxes that contain the text and allow the text to be moved on the viewport by coordinates or define, for example, up to many lines to show at the same time, perhaps achieving the Roll-up effect.
 
-Sub37 adopts the "Bring your own" Region model. Each adapter can define its own as long as it respects the provided protocol. `@sub37/captions-renderer` will handle all the cues as they are in regions and will style them according to the protocol, instead of using different styles for Region-boxed cues and non-boxed cues.
+Each adapter can define its own as long as it respects the provided protocol. `@sub37/captions-renderer` will handle all the cues as they are in regions and will style them according to the protocol, instead of using different styles for Region-boxed cues and non-boxed cues.
 
 The protocol is described here below. The `id` is needed for association with the region id contained inside `RenderingModifiers`. The other properties can be getters and used just as an access point to the final value. Also, adapters could use this structure and add their own properties so they can perform calculations in a private manner.
 
