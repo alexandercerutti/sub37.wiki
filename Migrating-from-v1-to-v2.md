@@ -119,3 +119,11 @@ Adapters are now responsible for emitting entities **in the order they should be
 
 As it happened in v1, entities list order determines how the CueNode is rendered in regions.
 Two different orders of entities may lead to very different outputs.
+
+---
+
+Generally speaking, you can now follow - [Guidelines and rules (v2)](https://github.com/alexandercerutti/sub37/wiki/Create-an-Adapter-‐-guidelines-and-rules-(v2)), containing Guidelines and rules for the v2.
+
+If you have any feedback, question or whatever about docs, open an issue and you'll be answered as soon as possible!
+
+_Thank you for using sub37!_
