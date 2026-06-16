@@ -2,7 +2,7 @@ Given the current web standard implementation situation, for what concerns media
 
 Adapters are made to be safe and emit clear-to-understand errors.
 
-### What is an Adapter?
+### First of all, what is an Adapter?
 
 An adapter is a class that extends a common `BaseAdapter` class (available from `@sub37/adapter-utils`), that overrides some of its methods and performs the conversion between the format you decide to support and the format supported by `sub37`.
 
