@@ -1,3 +1,6 @@
+> [!WARNING]
+> v1 is not supported anymore. You should upgrade to v2
+
 As per the current web standards, the current situation in web media handling could still be described as a whole mess and a far west (in the author's opinion). So, to avoid further contributing to the entropy of the web itself, adapters should follow some well-precise rules, built to make them safer.
 
 ### Each adapter should be a class
