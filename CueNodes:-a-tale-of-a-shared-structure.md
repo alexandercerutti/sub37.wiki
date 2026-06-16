@@ -24,11 +24,9 @@ So, in addition to `startTime`, `endTime`, and `content`, we have some more prop
 
 ## Entities
 
-Entities are whatever is part of the content but **is not the content**.
+Entities are whatever is part of the content but **is not the content**. Let's say, a "meta-content".
 
-Might be counterintuitive, but that's it. If you have some tags, like WebVTT's `<v Fred>` tag or some `<b>`s / `<i>`s, these will be belonging to Entities.
-
-For those familiar with the format, `Entities` interface has been created by taking inspiration from Telegram Bot API. In fact, each entity owns an `offset` (from the first character), a `length` (the length of the content inside tags), and the kind of entity. At the moment, the `Tag` entity and `Style` entity have been inserted, but `Style`s are not used and might be removed.
+Might be counterintuitive, but that's it. If you have some tags, like WebVTT's `<v Fred>` tag or some `<b>`s / `<i>`s, these will be belonging to Entities. They can describe Styles, certain tags, animations and so on. Regions can have them as well.
 
 Styles get usually associated with the tags or might create new tags.
 
@@ -44,11 +42,11 @@ It is the case of `Region` and `RenderingModifiers`.
 
 ### `Region`
 
-Regions are boxes that will contain cues and will allow them to be organized on the viewport according to several rules. For example, the maximum amount of lines before hiding the previous exceeding ones, or the maximum width before wrapping down.
+Most of the subtitle standards and format run on the concept of Regions. They are the boxes that contain the text and allow the text to be moved on the viewport by coordinates or define, for example, up to many lines to show at the same time, perhaps achieving the Roll-up effect.
 
-It is a matter of fact that `@sub37/captions-renderer` will handle all the cues as they are in regions and will style them according to `Region BYO`, instead of using different styles for Region-boxed cues and non-boxed cues.
+Sub37 adopts the "Bring your own" Region model. Each adapter can define its own as long as it respects the provided protocol. `@sub37/captions-renderer` will handle all the cues as they are in regions and will style them according to the protocol, instead of using different styles for Region-boxed cues and non-boxed cues.
 
-A Region BYO is described below. The `id` is needed for association with the region id contained inside `RenderingModifiers`. The other properties can be getters and used just as an access point to the final value. Also, adapters could use this structure and add their own properties so they can perform calculations in a private manner.
+The protocol is described here below. The `id` is needed for association with the region id contained inside `RenderingModifiers`. The other properties can be getters and used just as an access point to the final value. Also, adapters could use this structure and add their own properties so they can perform calculations in a private manner.
 
 ```typescript
 export interface Region {
@@ -82,7 +80,7 @@ export interface Region {
 
 `RenderingModifiers` are a set of properties that will change how a cue will get rendered. It might be its text alignment, its width, and its position in its _cuebox_ (which, in `@sub37/captions-renderer` is equivalent to the region box).
 
-For example, in the case of WebVTT, a `position:60%,line-right` property might be available. This means that the cue should be aligned on 60% on its right side. This means that its _cuebox_'s `width` will be 60%. In the case of `position:30%,line-left`, the cue should be placed at 30% on its left side. This means that there will be a left offset of the _cuebox_ of 30% and then the cue, whatever will it be its `width`.
+For example, in the case of WebVTT, the track might author a `position:60%,line-right` for a cue. This means that the cue should be aligned on 60% on its right side. This means that its _cuebox_'s `width` will be 60%. In the case of `position:30%,line-left`, the cue should be placed at 30% on its left side. This means that there will be a left offset of the _cuebox_ of 30% and then the cue, whatever will it be its `width`.
 
 So, `RenderingModifiers` allow, by being compliant with this interface, to change how the cue and its box will actually show up.
 
