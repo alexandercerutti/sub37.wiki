@@ -1,6 +1,6 @@
 Given the current web standard implementation situation, for what concerns media handling, could be described as a whole mess (according to author and other people), the API for creating adapters have been studied to prevent contributing to the entropy of the web itself.
 
-Adapters are made to be safe and omit clear errors.
+Adapters are made to be safe and emit clear-to-understand errors.
 
 ### What is an Adapter?
 
