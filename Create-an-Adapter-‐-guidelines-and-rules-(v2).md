@@ -157,10 +157,12 @@ export class MyRegionImplementation implements Region {
 }
 ```
 
-Sub37 works through the concept of _Bring Your Own Region_. Any adapter can define its own, but they must respect the protocol.
+Sub37 works through the concept of _Bring Your Own Region_. Any adapter can define its own, as long as they respect the protocol.
 Each Region should have an ID and has a method `getOrigin`, that will allow you to compute the position of the region on the canvas based on the width and the height of the rendering area itself.
 
 It is important that the `id` is consistent across same-region elements, as rendering might be using it to reuse the region element instead of creating a new one.
+
+You can read more about them [here](https://github.com/alexandercerutti/sub37/wiki/CueNodes:-a-tale-of-a-shared-structure#region).
 
 > [!NOTE]
 > Although the adapters were born to run in the browser and not in the backend, future revisions might unlock further usages in the backend. Therefore, it is advised to not use any environment-specific API. Those should be relegated to be used in the renderer, which knows the platform.
