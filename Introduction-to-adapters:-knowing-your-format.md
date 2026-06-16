@@ -16,4 +16,4 @@ Of course, building an adapter requires a good knowledge level of the format you
 
 ### Adapters should follow a specific set of rules
 
-An adapter, to be considered one by a `@sub37/server`, should observe some rules. These are described at [Adapters Guidelines and rules](https://github.com/alexandercerutti/sub37/wiki/Adapters-guidelines-and-rules).
+An adapter, to be considered one by a `@sub37/server`, should observe some rules. These are described at [Adapters Guidelines and rules](https://github.com/alexandercerutti/sub37/wiki/Adapters-guidelines-and-rules-(v2)).
