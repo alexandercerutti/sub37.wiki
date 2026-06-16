@@ -9,3 +9,7 @@
 - [Introduction: knowing your format](https://github.com/alexandercerutti/sub37/wiki/Introduction-to-adapters:-knowing-your-format)
 - [Guidelines and rules (v1)](https://github.com/alexandercerutti/sub37/wiki/Adapters-guidelines-and-rules-(v1))
 - [Guidelines and rules (v2)](https://github.com/alexandercerutti/sub37/wiki/Create-an-Adapter-‐-guidelines-and-rules-(v2))
+
+## Migration Guides
+
+- [Migrate from v1 to v2](https://github.com/alexandercerutti/sub37/wiki/Migrating-from-v1-to-v2)
