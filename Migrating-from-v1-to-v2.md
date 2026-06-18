@@ -136,6 +136,12 @@ Two different orders of entities may lead to very different outputs.
 
 ---
 
+### Region
+
+Region lost the possibility to specify a number `width` or `height`. It now only accepts strings, which must have units.
+
+---
+
 Generally speaking, you can now follow [Guidelines and rules (v2)](https://github.com/alexandercerutti/sub37/wiki/Create-an-Adapter-‐-guidelines-and-rules-(v2)), a document containing Guidelines and rules for the v2.
 
 If you have any feedback, question or whatever about docs, open an issue and you'll be answered as soon as possible!
