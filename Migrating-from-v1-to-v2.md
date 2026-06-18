@@ -10,6 +10,18 @@ A new `.connect()` method has been added to `@sub37/caption-renderer` in order t
 
 In fact, `.connect()` includes support to two new events added in this version: `USER_PAUSE` and `USER_RESUME`. They are mostly needed for animation running synchronization with play and pause of the video tag.
 
+```diff
+- server.addEventListener("cuestart", (cues) => { ... });
+- server.addEventListener("cuestop", () => { ... });
+- server.addEventListener("cueerror", () => { ... });
++
++ const presenter = document.getElementsByTagName("captions-renderer")[0];
++
++ presenter.connect(server, (parseError) => {
++	console.warn("Error happened:", parseError);
++ });
+```
+
 ## For Adapters authors
 
 Adapter protocol changed a lot. I warned you.
